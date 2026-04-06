@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国佛教史籍在日本的流传与演变</title>
+
+<!-- ========== 样式完全外置：修改 style.css 即可改变全站设计 ========== -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- 页面结构完全固定，以后永远不修改 -->
+<div class="bg-slider"></div>
+
+<div class="top-nav">
+    <div class="nav-title" id="siteTitle"></div>
+    <div class="nav-btns">
+        <button class="nav-btn" onclick="goHome()">首页</button>
+        <button class="nav-btn" onclick="openGallery()">图集</button>
+        <button class="nav-btn" onclick="openUpdate()">更新公告</button>
+    </div>
+</div>
+
+<div class="container">
+    <div class="main-title" id="mainTitle"></div>
+    <input class="search-bar" id="searchInput" placeholder="请输入书名检索..." oninput="searchBooks()">
+    <div class="result-level1" id="resultLevel1"></div>
+</div>
+
+<div class="modal" id="versionModal">
+    <div class="modal-box">
+        <span class="modal-close" onclick="closeVersionModal()">&times;</span>
+        <div class="modal-title" id="versionTitle"></div>
+        <div id="versionList"></div>
+    </div>
+</div>
+
+<div class="modal detail-modal" id="detailModal">
+    <div class="modal-box detail-box">
+        <span class="modal-close" onclick="closeDetailModal()">&times;</span>
+        <div class="detail-title" id="detailTitle"></div>
+        <div id="detailContent"></div>
+    </div>
+</div>
+
+<div class="modal gallery-modal" id="galleryModal">
+    <div class="modal-box gallery-box">
+        <span class="modal-close" onclick="closeGallery()">&times;</span>
+        <div id="galleryContent"></div>
+    </div>
+</div>
+
+<div id="noticeModal"></div>
+<div id="updateModal"></div>
+
+<!-- ========== 所有数据、逻辑、内容 全部外置 ========== -->
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
