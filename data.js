@@ -6,7 +6,7 @@ const siteConfig = {
 const galleryData = [
     { title: "日本自编佛教史籍主要载体大藏经演变与流传示意图", img: "https://i.imgs.ovh/2026/04/06/ZQ3zUn.png" },
     { title: "日藏善本所见中日佛教史籍传播信息网络示意图", img: "https://i.imgs.ovh/2026/04/07/ZWj6SQ.png" },
-    { title: "日藏善本所见中日佛教史籍交流情况示意图", img: "https://i.imgs.ovh/2026/06/ZQ38Oe.png" }
+    { title: "日藏善本所见中日佛教史籍交流情况示意图", img: "https://i.imgs.ovh/2026/04/06/ZQ38Oe.png" }
 ];
 
 const noticeContent = `
